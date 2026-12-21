@@ -12,17 +12,21 @@ Over a year late, but finally here, it's four films for October 2025!
 
 ### The Toxic Avenger
 
-**The Toxic Avenger** is a Tromo film through and through - it's knowing shlock, with just enough of a wink to camera. Peter Dinklage is excellent as the titular anti-hero, as he battles a corporation who cause his initial problems.
+**The Toxic Avenger** has the right amount of knowing winks for the volume of schlock.
 
-You're not going to getting a masterpiece here, but it's plenty of fun if you're in the mood for something silly.
+The movie follows Peter Dinklage as a janitor turned mutant, who wants to save his town from the evil, local corporation. It’s over the top, silly, cringey, and at times bad. It’s still a lot of fun if you enjoy something that is aiming at this level. 
+
+Enjoyable.
 
 ### One Battle After Another
 
-Paul Thomas Anderson delivers another masterpiece in **One Battle After Another**, a movie that is relentlessly kinetic despite a somewhat bumbling protagonist.
+Paul Thomas Anderson delivers another masterpiece in **One Battle After Another**.
 
-From the extended revolutionary prologue, through the long city sequence, the pace is maintained while building out a fascinating world. Di Caprio is good, but the entire cast deliver excellent performances.
+The film moves from an extended prologue of our lead’s revolutionary past, robbing and stealing as part of a counter-culture group, into the main plot of people’s past catching up with them seamlessly. 
 
-Very good.
+The movie is fast-paced, switching between the various swirling plot strands, and coming together in a final crash. 
+
+Very good. 
 
 ### Him
 
