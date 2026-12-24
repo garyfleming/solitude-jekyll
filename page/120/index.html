@@ -119,6 +119,44 @@
 
   
   <div class="postcontainer">
+  <h3><a href="/Archives/2004/03/21/TwentyFour24/">TwentyFour24</a></h1>
+  <p class="author">
+    <span class="date"> </span>
+  </p>
+  <div class="post">
+    <p>Yes, it has been an inordinately quiet week here. The last push of work in third year, along with the weekend of celebrations following the end, meant that I’ve been kept rather busy. Which brings us nicely to the subject of this post.</p>
+
+<p>As part of my third year at the University Of Glasgow, I’ve been involved in building a distributed, topic-driven web crawler in Java, with <a href="http://www.mrry.co.uk">Derek</a>, <a href="http://www.iratescotsman.com">Matt</a> and two others.</p>
+
+<p>The end result is <a href="http://www.twentyfour24.com">TwentyFour24bot</a>.</p>
+
+<p>There isn’t much there on the site yet, but I think we’ll be putting the source up (once we know it is ok to do so), as well as the dissertation.</p>
+
+<p>I don’t know how interesting the dissertation would be to most people (at 90 pages, it’s not exactly easy going), but we do outline some of the more interesting aspects of the design: keeping data moving smoothly around a distributed system under heavy load, implementation of politeness constraints for a crawler (a heavily overlooked area – we couldn’t find any other papers on this), and relevance algorithms (that don’t rely on PageRank networks).</p>
+
+<p>It’s probably not worth reading if you don’t have an interest in information retrieval, but we’re all just glad it’s over (and the website was sitting there, unlinked).</p>
+
+  </div>
+  <div class="divider"><img src="/assets/images/divider.png" /></div>
+  </div>
+  
+  <div class="postcontainer">
+  <h3><a href="/Archives/2004/03/16/21Grams/">21 Grams</a></h1>
+  <p class="author">
+    <span class="date"> </span>
+  </p>
+  <div class="post">
+    <p>Although certain people would have you believe that <strong>21 Grams</strong> involves intricate, interleaving plot lines coming together to form a carefully planned story, it doesn’t. After seeing it, you might agree with them, you’d be wrong.</p>
+
+<p>The real intelligence behind the film is the editing. The whole thing has been cut to give a fairly bland story a sense of interest by showing what happens to various characters out of order. This has been done far more convincingly elsewhere (<strong>Memento</strong>, for example), with more imaginative reasoning behind it.</p>
+
+<p>Despite this reliance on editing, 21 Grams is an ok film, but certainly not uplifting.</p>
+
+  </div>
+  <div class="divider"><img src="/assets/images/divider.png" /></div>
+  </div>
+  
+  <div class="postcontainer">
   <h3><a href="/Archives/2004/03/14/BlueTeam/">Blue Team</a></h1>
   <p class="author">
     <span class="date"> </span>
@@ -181,42 +219,6 @@
 <p>Additionally, processor time is cheap. The spammers buy a few more boxes and let them deal with the backlog of processor time. The cost of this is not prohibitively high.</p>
 
 <p>Nice try though, but it just won’t work.</p>
-
-  </div>
-  <div class="divider"><img src="/assets/images/divider.png" /></div>
-  </div>
-  
-  <div class="postcontainer">
-  <h3><a href="/Archives/2004/03/05/InfernalAffairs/">Infernal Affairs</a></h1>
-  <p class="author">
-    <span class="date"> </span>
-  </p>
-  <div class="post">
-    <p>You have to wonder how much has been lost in translation in films like <strong>Infernal Affairs</strong>. The direction is stylish but functional, the plot good, but the dialogue seems very basic; like the mangled simplification of a poor translation.</p>
-
-<p>The film does not suffer too much for this: the story is still comprehensible, even if it does have a few bizarre subplots (was the psychiatrist really necessary?).</p>
-
-<p>Worth seeing.</p>
-
-  </div>
-  <div class="divider"><img src="/assets/images/divider.png" /></div>
-  </div>
-  
-  <div class="postcontainer">
-  <h3><a href="/Archives/2004/03/04/GzipCSS/">Gzip CSS</a></h1>
-  <p class="author">
-    <span class="date"> </span>
-  </p>
-  <div class="post">
-    <p>Using a very simple technique, it is possible to <a href="http://www.fiftyfoureleven.com/sandbox/compress-css-with-php/">compress your <acronym title="Cascading Style Sheets">CSS</acronym></a> files with <acronym title="PHP Hypertext Processor">PHP</acronym>.</p>
-
-<p>Following the instructions on that site, and you can cut your CSS files by a large percentage. Good for bandwidth, good for visitors.</p>
-
-<p>However, I would suggest one modification to the code given: do some user-agent sniffing for Netscape 4. Now, normally I’m not a fan of <acronym title="User Agent">UA</acronym> specific techniques, but if you don’t make an exception in this case, the GZip process will crash Netscape 4.</p>
-
-<p>The problem is that it is difficult to target that particular browser. After some careful observation of various similar UA string, I think it is sufficient to not run the compression routine if you find the string <code class="language-plaintext highlighter-rouge">Mozilla/4</code> but not the string <code class="language-plaintext highlighter-rouge">compatible</code>.</p>
-
-<p>In addition, I’ve set up an htacess rule to parse .css files, rather than rename them to .php.</p>
 
   </div>
   <div class="divider"><img src="/assets/images/divider.png" /></div>

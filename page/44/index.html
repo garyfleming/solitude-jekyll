@@ -119,6 +119,42 @@
 
   
   <div class="postcontainer">
+  <h3><a href="/Archives/2010/07/04/film-fight-2010-june/">Film Fight 2010: June</a></h1>
+  <p class="author">
+    <span class="date"> </span>
+  </p>
+  <div class="post">
+    <p>Three new films this month, all quite different.</p>
+
+<p><strong>Rec 2</strong> picks up immediately after the ending of <a href="/Archives/2008/07/04/film-fight-april-2008/">Rec</a>, with a SWAT team about to enter the quarantined Spanish apartment building. Rather than shy away from the weak ending of the original, it embraces it and builds a fairly silly plot around it. There’s all-sorts of terrible tell-don’t-show storytelling on display here, and that undermines a good amount of the work done elsewhere. Despite a forgettable plot, the audio-visual design is fantastic: in-camera glitches, sound breaking up and distorting in just the right way to make you squirm, and THAT scene with the boy. Genuinely creepy horror in places, let down by the plot changes. (See <a href="http://twitter.com/garyfleming/status/15340433017">my Rec 2 Twitter review</a>).</p>
+
+<p><strong>The Killer Inside Me</strong> is, if nothing else, beautifully shot with art-direction in the opening credits that most films can’t muster in 90 minutes. The look throughout is striking, whether we’re observing the lead sitting in a chair or brutalising another character needlessly, and he brutalises other characters frequently. There are several fairly uncomfortable, difficult scenes here; scenes of reasonably extreme violence against women (in the context of modern cinema, at least). While they’re extremely powerful and shocking moments, they sit amongst a plot that for the most part lurches along and doesn’t really get anywhere. The film is purposefully rife with ambiguity as we, the audience, try to fill in the gaps around why the lead is such a cruel and twisted man. Sadly, it’s just not interesting or well-done enough to really bother. The idea of irredeemable characters, monsters for their own sake, has surely been done better than this many times before. (See <a href="http://twitter.com/garyfleming/status/15659114490">my The Killer Inside Me Twitter review</a>).</p>
+
+<p>Finally, <strong>Shrek Forever After</strong> marks the supposed end of the series, with Dreamworks claiming they won’t make any more. I wish they’d stopped at least one film back (perhaps two). The latest film in the series is definitely not a classic, lacking the originality, creativity or joy of the original Shrek. The plot is fairly forgettable and largely unimportant, with the majority of the laughs (and there are some good laughs in there) coming from little visual cues. The source material here has been stretched a little too thin: had this been an episode in a 25 minute cartoon series, you wouldn’t have noticed the difference. Okay, but not great. (See <a href="http://twitter.com/garyfleming/status/17194132498">my Shrek Forever After Twitter review</a>).</p>
+
+<p>While I didn’t think any of the films this month were particularly great, the winner is <strong>Rec 2</strong>. Despite a fairly nonsensical plot, it delivered where it mattered: providing a horror-filled, cinematic experience.</p>
+
+  </div>
+  <div class="divider"><img src="/assets/images/divider.png" /></div>
+  </div>
+  
+  <div class="postcontainer">
+  <h3><a href="/Archives/2010/06/21/film-fight-2010-may/">Film Fight 2010: May</a></h1>
+  <p class="author">
+    <span class="date"> </span>
+  </p>
+  <div class="post">
+    <p>It may be a few weeks late, but the Film Fight for May is an extremely light one with only one film.</p>
+
+<p><strong>Four Lions</strong> is another interesting piece of comedy from Chris Morris. The premise is a comedy that follows a few would-be suicide bombers from their hometowns to training camps and back. Rather than being mean-spirited or relying on controversy, what we get is a great British farce as we see how absolutely incompetent most of the crew are. There are a few stark moments, but it’s almost entirely silly, poking fun at the idea of the bombers and their ridiculous scheme. (See <a href="http://twitter.com/garyfleming/status/13662546747">my Four Lions Twitter review</a>).</p>
+
+<p>And the winner is… <strong>Four Lions</strong>. Obviously.</p>
+
+  </div>
+  <div class="divider"><img src="/assets/images/divider.png" /></div>
+  </div>
+  
+  <div class="postcontainer">
   <h3><a href="/Archives/2010/05/09/film-fight-2010-april/">Film Fight 2010: April</a></h1>
   <p class="author">
     <span class="date"> </span>
@@ -282,92 +318,6 @@ public class Person {
 <p>All the validation is then handled for you, reducing the amount of code and making your bean classes very clearly state the constraints under which they operate. You know a first name is not just any old nullable string by just looking at the class, and you know ages have limitations in your particular domain of interest. The code is more expressive and concise, and that’s a very good thing.</p>
 
 <p>There’s a lot more to the JSR-303 specification, and it has all the features you might want. While I fully intend to go into the other features at another time, I’d strongly recommend browsing the spec to see some of the power and flexibility available to you.</p>
-
-  </div>
-  <div class="divider"><img src="/assets/images/divider.png" /></div>
-  </div>
-  
-  <div class="postcontainer">
-  <h3><a href="/Archives/2010/04/05/modern-java-lombok/">Modern Java: Lombok</a></h1>
-  <p class="author">
-    <span class="date"> </span>
-  </p>
-  <div class="post">
-    <p>In recent months, I’ve been looking at a lot of new Java libraries to see what I’d like to use and what I think still has a way to go. I’ll be posting about them all in due course but I wanted to mention <a href="http://projectlombok.org/">Lombok</a> first.</p>
-
-<p>First, a class:</p>
-
-<pre class="brush: java; title: ; notranslate" title="">public class Person {
-    private String firstName;
-    private String lastName;
-    private int age;
-
-    public String getFirstName() {
-      return firstName;
-    }
-    public void setFirstName(String firstName) {
-      this.firstName = firstName;
-    }
-    public String getLastName() {
-      return lastName;
-    }
-    public void setLastName(String lastName) {
-      this.lastName = lastName;
-    }
-    public int getAge() {
-      return age;
-    }
-    public void setAge(int age) {
-      this.age = age;
-    }
-}
-</pre>
-
-<p>The problem here is that everything after <code class="language-plaintext highlighter-rouge">public int age</code> is predictable and verbose; you know that this is a Java bean class and that the fields are likely going to have getters and setters just like those provided. If we know exactly what to expect, shouldn’t the compiler take care of that for us rather than having us specify more code? Less code is often cleaner code.</p>
-
-<p>For several years now, people have been asking for the idea of <a href="http://weblogs.java.net/blog/rbair/archive/2007/01/properties_in_j.html">properties in Java</a>. That is, being able to define fields and automatically having standard getters and setters defined, without having to clutter the class file with boilerplate. The most common (and reasonable) response for avoiding this is that it would be difficult to implement without affecting backwards compatibility.</p>
-
-<p>While those proposals are pretty much dead at the moment, Lombok saves us from having to specify our standard getters and setters by marking our classes as beans and then jumping into the compilation process to make sure getters and setters are generated. The above code becomes:</p>
-
-<pre class="brush: java; title: ; notranslate" title="">@Data
-public class Person {
-    private String firstName;
-    private String lastName;
-    private int age;
-}
-</pre>
-
-<p>That’s right: the 18 or so lines of getter/setter boilerplate are replaced by the tiny little <a href="http://projectlombok.org/features/Data.html">@Data</a> annotation, and the code is much cleaner. As a bonus, @Data also generates a <code class="language-plaintext highlighter-rouge">toString()</code>, an <code class="language-plaintext highlighter-rouge">equals()</code> and a <code class="language-plaintext highlighter-rouge">hashCode()</code>. You can use the other Lombok annotations to tweak the behaviour, but this is what most people are going to want.</p>
-
-<p>Also of note is the <a href="http://projectlombok.org/features/Cleanup.html">@Cleanup annotation</a>, which provides automatic resource management (ARM) for using input/output streams. While this will be less essential if ARM arrives in Java 7, it’s a handy little helper for the time being.</p>
-
-<p>While Lombok can’t make bad code good, it can make verbose code a lot more succinct.</p>
-
-  </div>
-  <div class="divider"><img src="/assets/images/divider.png" /></div>
-  </div>
-  
-  <div class="postcontainer">
-  <h3><a href="/Archives/2010/04/03/film-fight-2010-march/">Film Fight 2010: March</a></h1>
-  <p class="author">
-    <span class="date"> </span>
-  </p>
-  <div class="post">
-    <p>The March 2010 film fight includes no fewer than 6 brand new movies. That should make up for the slightly quieter-than-usual February. Onwards…</p>
-
-<p><strong>The Crazies</strong> looked like it had decent potential: a Romero remake about an infected township, lots of explosions and action, and a little humour alongside. It blows it. The action overwhelms the story from the very beginning, moving things on to the next set-piece before really establishing any of the characters. Without anyone we actually care about, the film suffers immensely. The plot itself is as expected, but it fails to hit any of the big scares a film like this needs. It never gets better than mediocre. (See <a href="http://twitter.com/garyfleming/status/9894174477">my The Crazies Twitter review</a>).</p>
-
-<p>A lot was expected of Tim Burton’s foray into Lewis Carroll’s classic novel, but <strong>Alice In Wonderland</strong> disappoints. It’s not a filming of either Alice story but a bizarre sequel/retelling. It fails by paying too much fan-service to the world of Wonderland, attempting to squeeze every character into this semi-new narrative, rather than tell a more coherent tale. The characters themselves are the high-point, with some great (if too short) appearances by the Mad Hatter and the Cheshire Cat. Does the spectacle of 3d make up for some of the story failings? No, not this time. Unlike Avatar, the effects on display are average at best. Some of the scenes work better than others, but some are clearly flat layers. There are also some frankly odd choices in the direction: tightly pulled-focus does not work in 3D. All in all, a disappointment.  (See <a href="http://twitter.com/garyfleming/status/10122829856">my Alice In Wonderland Twitter review</a>).</p>
-
-<p><strong>Crazy Heart</strong> earned Jeff Bridges an Oscar for his performance as drunken country singer, Bad Blake; and rightly so. The performances in this film are high quality, without ever getting towards scenery-chewing territory. Both Bridges and Maggie Gyllenhaal put in excellent and subtle performances, saying as much with quiet looks as with their words. The solid getting-your-life-together is marred only by a weak ending, when the central character gets his life together a little too fast to feel satisfying. A little more adversity and struggle here would’ve completed this very worthwhile film a lot better. (See <a href="http://twitter.com/garyfleming/status/10427696391">my Crazy Heart Twitter review</a>).</p>
-
-<p>Martin Scorsese manages to show some great form with his latest work, <strong>Shutter Island</strong>, before ruining it with a cheap ending. The story follows a US Marshall tracking down an escaped mental patient on a small island off the US mainland. The film is spiked with a Lynch-ian vibe throughout, that something sinister is happening without being clear about what is wrong. It’s beautifully shot, if a little over-the-top in places. Leonardo Dicaprio pulls in a solid performance, but he can’t cover up the poor ending. The last thirty minutes devolve into cheap, seen-it-before cliche. A great beginning, that deserved a much better conclusion. (See <a href="http://twitter.com/garyfleming/status/10465887430">my Shutter Island Twitter review</a>).</p>
-
-<p><strong>The Girl With The Dragon Tattoo</strong> fails to live up to the not-inconsiderable hype. While some of the acting is solid, the story is full of cheap genre cliches. If you can imagine taking a high-street bestselling thriller and filming it straight-up, then you can imagine this movie: our heroes get involved in a murder investigation, working through it by uncovering previously indecipherable (but ultimately nonsense) clues. It’s slow to get started, and fails to engage. If you can switch off and not worry too much about how coherent the investigation is, then you can probably get something out of the performances. Otherwise, I’d pass on this film. (See <a href="http://twitter.com/garyfleming/status/10817443727">my Girl With The Dragon Tattoo Twitter review</a>).</p>
-
-<p>Finally, <strong>I Love You, Phillip Morris</strong> is a real wasted opportunity, from what seems like it could be a genuinely brilliant story about a conman who will go to great lengths to get what he wants. Instead we have a movie that sits between flimsy comedy and feel-good movie, but never really reaching either. The central relationship between Jim Carrey and Ewan McGregor never feels convincing or genuine, needing more time to develop than the few moments we are given. The film desperately needed a longer run-time in order to show more development. Here’s a hint: if you have more than one montage (I think there were at least 3-4), you need a longer movie. A real shame, as it would be good to see Carrey do another serious film. (See <a href="http://twitter.com/garyfleming/status/10991752397">my I Love You, Phillip Morris review</a>).</p>
-
-<p>The winner this month is <strong>Crazy Heart</strong>, mostly for the fantastic performances by the central cast and despite the short final act.</p>
 
   </div>
   <div class="divider"><img src="/assets/images/divider.png" /></div>
