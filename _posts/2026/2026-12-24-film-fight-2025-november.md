@@ -8,7 +8,7 @@ categories:
   - Films
 ---
 
-November 2025 had 10 new movies...
+November 2025 had 11 new movies...
 
 ### House of Dynamite
 
@@ -88,11 +88,19 @@ Decent.
 
 ### Shell
 
-Finally, **Shell** is a horror film about an actress undergoing a cosmetic procedure that has unexpected consequences.
+**Shell** is a horror film about an actress undergoing a cosmetic procedure that has unexpected consequences.
 
 Elisabeth Moss and Kate Hudson are both fine as said actress and CEO of the cosmetics company, and the first half seems okay - a handful of moments making it feel cheap. In the end, it gives into shlock and just gets silly.
 
 Not for me.
+
+### Good Fortune
+
+Finally, **Good Fortune** is a comedy about an angel who tries, and fails, to help a man who is struggling and a businessman by switching their bodies.
+
+The three leads are all fine, and there are some funny moments, but the movie meanders through most of the movie. You won't particularly care about what happens to any of them.
+
+Meh.
 
 ### The November Winner
 
