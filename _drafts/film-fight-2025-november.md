@@ -96,4 +96,4 @@ Not for me.
 
 ### The November Winner
 
-...
+The November winner is **Roofman**. I was surprised by how much I enjoyed it.
