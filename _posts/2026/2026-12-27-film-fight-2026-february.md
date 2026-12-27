@@ -37,13 +37,13 @@ This film is nonsense from end to end, and not the good kind. From the odd premi
 
 Skip.
 
-### How To Make A Killing
+### Good Luck, Have Fun, Don't Die
 
-I'm not sure why we're still trying to make Glenn Powell a leading man, but the latest attempt is **How To Make A Killing**. A man decides he deserves more from life, so decides to bump off the other heirs to a fortune so he can inherit it.
+Finally, **Good Luck, Have Fun, Don't Die** has Sam Rockwell play an oddball who holds up a diner, claiming to be there to try to prevent a catastrophe in the future.
 
-It looks like it'll be silly fun, but is mostly dreary. The audience can't have a good time, because it never really seems like anyone else is.
+The premise is silly but the entire thing works on Rockwell's oddball charm, freewheeling through some bizarre situations while trying to fight off agents trying to stop him. 
 
-Meh.
+Good.
 
 ### The February Winner
 
