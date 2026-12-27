@@ -1,5 +1,5 @@
 ---
-title: "Film Fight 2024: Finale"
+title: "Film Fight 2025: Finale"
 date: 2026-12-24T17:00
 author: Gary Fleming
 layout: post
