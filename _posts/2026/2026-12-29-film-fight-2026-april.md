@@ -8,7 +8,7 @@ categories:
   - Films
 ---
 
-For April, we have three films in the fight.
+For April, we have four films in the fight.
 
 ### Crime 101
 
@@ -26,12 +26,20 @@ We get enough of the stakes, a big adventure, and lots of fun surprises. This is
 
 ### Send Help
 
-Finally, **Send Help** sees Sam Raimi circling the horror genre, with Rachel McAdams as the unexpectedly handy survivor of a plane crash. As her asshole boss gives her a hard time, she shows just how capable she is.
+**Send Help** sees Sam Raimi circling the horror genre, with Rachel McAdams as the unexpectedly handy survivor of a plane crash. As her asshole boss gives her a hard time, she shows just how capable she is.
 
 Yes, it's melodramatic, and they repeat the same beats a few too many times, but it's still a fun, interesting horror-thriller.
 
 Decent.
 
+### Pizza Movie
+
+Finally, **Pizza Movie** is a silly comedy about college students who accidentally take a drug that sends them on a weird adventure, while waiting for their pizza delivery.
+
+You're not getting a masterpiece here, but if you're up for something stupid then it's got a fair few laughs and will hold your interest.
+
+Fine.
+
 ### The April Winner
 
-All three films are good, but **Crime 101** takes it.
+There are several good films, but **Crime 101** takes it.
