@@ -9,10 +9,10 @@ def promote_draft(draft_path):
     draft = Path(draft_path)
     if not draft.exists():
         print(f"Draft file not found: {draft_path}")
-        return
+        return False
     if not draft.parent.name == '_drafts':
         print("File must be in the _drafts directory.")
-        return
+        return False
     posts_dir = draft.parent.parent / '_posts'
     year = datetime.now().strftime('%Y')
     year_dir = posts_dir / year
@@ -22,12 +22,14 @@ def promote_draft(draft_path):
     new_path = year_dir / new_name
     if new_path.exists():
         print(f"File already exists in {year_dir}: {new_path}")
-        return
+        return False
     shutil.move(str(draft), str(new_path))
     print(f"Moved and renamed to {new_path}")
+    return True
 
 if __name__ == '__main__':
     if len(sys.argv) != 2:
         print("Usage: python promote.py <draft_file_path>")
+        sys.exit(2)
     else:
-        promote_draft(sys.argv[1])
+        sys.exit(0 if promote_draft(sys.argv[1]) else 1)
